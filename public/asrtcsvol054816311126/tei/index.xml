@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <TEI xmlns="http://www.tei-c.org/ns/1.0">
+      <teiHeader>
+          <fileDesc>
+              <titleStmt>
+                  <title>
+                      <!-- Your Title Here -->
+                  </title>
+              </titleStmt>
+              <publicationStmt>
+                  <p></p>
+              </publicationStmt>
+              <sourceDesc>
+                  <p></p>
+              </sourceDesc>
+          </fileDesc>
+      </teiHeader>
+
+      <facsimile sameAs="https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/manifest.json">
+                    <surface xml:id="f000" ulx="0" uly="0" lrx="1395" lry="2000" sameAs="https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/canvas/1" ><label>ASR_TCS_vol548_1631_f1254R</label><graphic mimeType="application/json" url="https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/9e5640474c7888ed6094e94774c1765e"/></surface>
+          <surface xml:id="f001" ulx="0" uly="0" lrx="1340" lry="2000" sameAs="https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/canvas/2" ><label>ASR_TCS_vol548_1631_f1254V</label><graphic mimeType="application/json" url="https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/7357f87e3d43b71c4db0393ae1a76884"/></surface>
+
+      </facsimile>
+
+      <text xml:id="text">
+<body><div>
+    <pb facs="#fol1254r" />
+<ab>
+<lb />Pro Ven. Accademia Pictorum et Scultorum de U[rbe principali contra][1]
+<lb />Franciscum de Corneliis ex [adverso principalem.] […][2] 
+<lb />se die 25 huius domi dimissa copia eundem citasse ad [solvendum canones][3] 
+<lb />vinea decursos et non solut[os] […][4] 
+<lb />se obligationis et Iurium de q[uibus in actis] [calcu-][5] 
+<lb />landum quatenus etc. docendum etc. alias videndum [contra ipsos decerni][6] 
+<lb />et relaxari mandatum executivum ut supra […][7] 
+<lb />dictorum Canonum pro […][8] 
+</ab>
+<ab>
+<lb />[1] Damaged margin.
+</ab>
+<ab>
+<lb />[2] Damaged margin.
+</ab>
+<ab>
+<lb />[3] Damaged margin.
+</ab>
+<ab>
+<lb />[4] Damaged margin.
+</ab>
+<ab>
+<lb />[5] Damaged margin.
+</ab>
+<ab>
+<lb />[6] Damaged margin.
+</ab>
+<ab>
+<lb />[7] Damaged margin.
+</ab>
+<ab>
+<lb />[8] Damaged margin.
+</ab>
+
+<pb facs="#fol1254v" />
+<ab>
+<lb />dictam vineam essi devolutam instanti et quodcumquae
+<lb />decretis de super necessarium et opportunum fieri et Interponi
+<lb />ad primam diem Instante eadem principali sive etc. Relatione facta comparuit D. Petrus Fran.s de Rubeis
+<lb />Camerarius et procurator et repetito Instromento obligationis dequo
+<lb />in actis facto calculavit in scutis (…) monetae proquibus
+<lb />petiit et obtinuit relaxari mandatum exequtivum ut supra nisi ad primam diem cum intimatione.
+</ab>
+
+  </div></body>
+      </text>
+  </TEI>
