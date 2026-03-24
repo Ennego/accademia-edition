@@ -1,0 +1,105 @@
+{
+	"@context": [
+		"http://www.w3.org/ns/anno.jsonld",
+		"http://iiif.io/api/presentation/3/context.json"
+	],
+	"id": "http://localhost:8080/asrtcsvol054816311126/iiif/manifest.json",
+	"type": "Manifest",
+	"items": [
+		{
+			"id": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f000",
+			"type": "Canvas",
+			"items": [
+				{
+					"id": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f000/annotationpage/0",
+					"type": "AnnotationPage",
+					"items": [
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f000/annotationpage/0/annotation/0",
+							"type": "Annotation",
+							"motivation": "painting",
+							"body": {
+								"id": "https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/9e5640474c7888ed6094e94774c1765e",
+								"format": "image/jpeg",
+								"type": "Image",
+								"height": 2000,
+								"width": 1395,
+								"service": [
+									{
+										"id": "https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/9e5640474c7888ed6094e94774c1765e",
+										"type": "ImageService2",
+										"profile": "http://iiif.io/api/image/2/level2.json"
+									}
+								]
+							},
+							"target": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f000"
+						}
+					]
+				}
+			],
+			"height": 2000,
+			"width": 1395,
+			"label": {
+				"none": [
+					"ASR_TCS_vol548_1631_f1254R"
+				]
+			},
+			"annotations": []
+		},
+		{
+			"id": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f001",
+			"type": "Canvas",
+			"items": [
+				{
+					"id": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f001/annotationpage/0",
+					"type": "AnnotationPage",
+					"items": [
+						{
+							"@context": "https://www.w3.org/ns/anno.jsonld",
+							"id": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f001/annotationpage/0/annotation/0",
+							"type": "Annotation",
+							"motivation": "painting",
+							"body": {
+								"id": "https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/7357f87e3d43b71c4db0393ae1a76884",
+								"format": "image/jpeg",
+								"type": "Image",
+								"height": 2000,
+								"width": 1340,
+								"service": [
+									{
+										"id": "https://nationalgalleryofart.github.io/accademia-documents-iiif/asrtcsvol054816311126/7357f87e3d43b71c4db0393ae1a76884",
+										"type": "ImageService2",
+										"profile": "http://iiif.io/api/image/2/level2.json"
+									}
+								]
+							},
+							"target": "http://localhost:8080/asrtcsvol054816311126/iiif/canvas/f001"
+						}
+					]
+				}
+			],
+			"height": 2000,
+			"width": 1340,
+			"label": {
+				"none": [
+					"ASR_TCS_vol548_1631_f1254V"
+				]
+			},
+			"annotations": []
+		}
+	],
+	"label": {
+		"en": [
+			"asrtcsvol054816311126"
+		]
+	},
+	"seeAlso": [
+		{
+			"id": "https://cu-mkp.github.io/editioncrafter-data/fr640_3r-3v-example/glossary.json",
+			"type": "Dataset",
+			"label": "Glossary",
+			"format": "text/json"
+		}
+	]
+}
